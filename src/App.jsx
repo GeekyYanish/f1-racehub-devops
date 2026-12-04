@@ -20,18 +20,18 @@ function App() {
   return (
     <div className="app">
       <nav>
-        <h2><span>F1</span> RACEHUB</h2>
+        <h2><span>F1</span> RACING HUB</h2>
         <div className="navlinks">
           <a href="#home">Home</a>
           <a href="#standings">Standings</a>
           <a href="#teams">Teams</a>
         </div>
-        <div className="live">● RACE SEASON</div>
+        <div className="live">RACE SEASON</div>
       </nav>
 
       <section className="hero" id="home">
         <div className="hero-content">
-          <p className="eyebrow">THE WORLD OF MOTORSPORT</p>
+          <p className="eyebrow">THE WORLD OF RACING</p>
           <h1>BUILT FOR<br/><span>THE FAST.</span></h1>
           <p className="sub">
             The ultimate Formula 1 dashboard.
@@ -90,6 +90,7 @@ function App() {
         <h2><span>F1</span> RACEHUB</h2>
         <p>ENGINEERED FOR SPEED. POWERED BY DEVOPS.</p>
         <small>Academic DevOps Mini Project · 2026</small>
+        <a href="#home">BACK TO TOP ↑</a>
       </footer>
     </div>
   )
